@@ -75,10 +75,10 @@ The platform integrates **ASQ-3** and **M-CHAT-R** screening tools, maintains se
 ---
 
 ## 👥 Team
-- Hafsa Mudassar (2022-CS-569)
-- Amman Fatima (2022-CS-506)  
-- Hassam Akram (2022-CS-542)  
-- Rabia Babar (2022-CS-561)
+- Hafsa Mudassar 
+- Amman Fatima 
+- Hassam Akram 
+- Rabia Babar 
 
 **Supervisor:**  
 - Dr. Sadia Tariq  
@@ -98,7 +98,7 @@ Department of Computer Science, UET Lahore
 ## 📌 Note
 
 This project is developed as part of the **Final Year Project (FYP)** and presented at **PINTECH Expo 2026**.  
-The system is intended for academic and research purposes.
+The system is intended for academic and research purposes and it is not a diagnostic tool.
 
 ---
 
